@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:background="@color/bg_main">
+
+    <Button
+        android:id="@+id/btnAlert"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Вы уверены?"
+        android:backgroundTint="@color/btn_primary"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/btnDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Календарик"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/btn_secondary"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/btnTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Часики"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/btn_primary"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/btnCustom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Напиши"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/btn_secondary"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Результат будет здесь"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"
+        android:textColor="@color/text_dark"
+        android:background="@color/white"
+        android:padding="8dp" />
+
+</LinearLayout>
